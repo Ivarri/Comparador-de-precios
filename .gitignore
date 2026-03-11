@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# Logs
+*.log
+
+# Scraper dumps
+*_dump.html
+*_dump.txt
+*_debug.html
+*_response_debug.html
+*_impersonate.html
+
